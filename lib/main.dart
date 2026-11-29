@@ -15,7 +15,7 @@ import 'core/services/secure_storage_service.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Hubungkan aplikasi ke Firebase (konfigurasi dibaca dari google-services.json).
+
   await Firebase.initializeApp();
   debugPrint('Firebase terhubung: ${Firebase.app().options.projectId}');
 

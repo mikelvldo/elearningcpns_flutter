@@ -14,6 +14,11 @@ class AppColors {
   static const textPrimary = Color(0xFF0F1B3D);
   static const textSecondary = Color(0xFF6B7794);
 
+  static const success = Color(0xFF1FA463);
+  static const successBackground = Color(0xFFE6F6EE);
+  static const warning = Color(0xFFF5A524);
+  static const warningBackground = Color(0xFFFFF4DE);
+
   static const error = Color(0xFFD93025);
   static const errorBackground = Color(0xFFFDECEA);
 

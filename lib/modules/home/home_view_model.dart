@@ -119,6 +119,8 @@ class HomeViewModel extends GetxController {
     refreshContinue();
   }
 
+  void openTryout() => Get.toNamed(Routes.tryout);
+
   Future<void> logout() async {
     await _authRepository.logout();
     await _secureStorage.deleteToken();

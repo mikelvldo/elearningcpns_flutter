@@ -12,6 +12,7 @@ import 'widgets/continue_card.dart';
 import 'widgets/course_card.dart';
 import 'widgets/course_card_skeleton.dart';
 import 'widgets/home_header.dart';
+import 'widgets/tryout_banner.dart';
 
 class HomeView extends GetView<HomeViewModel> {
   const HomeView({super.key});
@@ -31,6 +32,10 @@ class HomeView extends GetView<HomeViewModel> {
             physics: const AlwaysScrollableScrollPhysics(),
             children: [
               HomeHeader(controller: controller),
+              Padding(
+                padding: EdgeInsets.fromLTRB(20.w, 20.h, 20.w, 0),
+                child: TryoutBanner(onTap: controller.openTryout),
+              ),
               Padding(
                 padding: EdgeInsets.fromLTRB(20.w, 20.h, 20.w, 32.h),
                 child: Obx(_buildContent),

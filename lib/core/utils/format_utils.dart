@@ -18,3 +18,12 @@ String levelLabel(String level) {
       return level;
   }
 }
+
+/// 3725 -> "01:02:05" (format jam CAT BKN).
+String formatClock(int seconds) {
+  final s = seconds < 0 ? 0 : seconds;
+  final h = (s ~/ 3600).toString().padLeft(2, '0');
+  final m = ((s % 3600) ~/ 60).toString().padLeft(2, '0');
+  final sec = (s % 60).toString().padLeft(2, '0');
+  return '$h:$m:$sec';
+}
